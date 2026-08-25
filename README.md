@@ -1,3 +1,5 @@
+
+
 # Basic Customer Service RAG Implementation
 
 A simple Retrieval-Augmented Generation (RAG) system with **Turkish language support** for customer service.  
@@ -22,7 +24,7 @@ You can upload an FAQ PDF and ask questions to get accurate answers.
 
 ## Installation
 ```
-git clone https://github.com/your-username/Basic-customer-service-RAG-implementation.git
+git clone https://github.com/fatihkadim/Basic-customer-service-RAG-implementation.git
 
 cd Basic-customer-service-RAG-implementation
 
